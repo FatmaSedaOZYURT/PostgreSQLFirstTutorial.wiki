@@ -3,21 +3,26 @@ Microsoft SQL Server, iş ve farklı veri depolama çözümlerinin akışı, esa
 
 # SQL Server ve PostreSQL Arasındaki Key Farkı
 
-### CSV desteği: Virgülle ayrılmış değerler dosyasıdır. 
+### CSV desteği
+Virgülle ayrılmış değerler dosyasıdır. 
 CSV desteği konuşulduğunda Postgres başrolü alır. Verilerin hızlı işlenmesine yardımcı olan copy to ve copy from gibi farklı komutlar sağlar. Ayrıca yardımcı hata mesajları sağlar. İçe aktarmayla ilgili küçük bir sorun varsa, bir hata verir ve içe aktarmayı o anda ve orada durdurur. SQL sunucusu ise verilerin içe aktarılmasını veya dışa aktarılmasını desteklemez.
 
 
-### Cross-platform: Bir dil için veya herhangi bir dil için bugünün dünyasında, cross-platform gerçekten çok önemlidir. IT endüstrisiyle ve teknolojinin gelişimiyle, open source sistemleri oldukları için Linux ve UNIX üzerinden erişilebilir olması oldukça önemli hale gelmiştir. 
+### Cross-platform
+Bir dil için veya herhangi bir dil için bugünün dünyasında, cross-platform gerçekten çok önemlidir. IT endüstrisiyle ve teknolojinin gelişimiyle, open source sistemleri oldukları için Linux ve UNIX üzerinden erişilebilir olması oldukça önemli hale gelmiştir. 
 
 SQL Server, Red Hat Enterprise Linux (RHEL), SUSE Linux Enterprise Server (SLES) ve Ubuntu'da desteklenir. Ayrıca Linux üzerinde Docker Engine veya Windows/Mac için Docker üzerinde çalışabilen bir Docker görüntüsü olarak da desteklenir. (Yeni güncellemelerle birlikte)
 
 Postgres Linux, BSD, Solaris ve ayrıca Windows'ta kullanılabilir.
 
-### Prosedürel Dil Özellikleri:  PL/PGSQL, farklı modern özelliklere sahip Postgres tarafından sağlanan yerel bir prosedür dilidir. JSON veri türünü destekler ve bu nedenle tek bir pakette bulunan nihai güce ve çok sayıda esnekliğe sahiptir. Buna ek olarak, bir kullanıcı Postgres'te prosedürel diller olarak desteklendiğinden Python, Perl, R, Java, PHP'yi SQL ile kolayca kullanabilir. MS SQL Server ayrıca yerleşik bir özellik olarak yordamsal dil desteği sağlar. Fakat bu özellik biraz dağınık, yavaş ve zayıf özelliklere sahip. Ayrıca, her zaman meydana gelen farklı hatalarla küçük hatalara sahiptir.
+### Prosedürel Dil Özellikleri  
+PL/PGSQL, farklı modern özelliklere sahip Postgres tarafından sağlanan yerel bir prosedür dilidir. JSON veri türünü destekler ve bu nedenle tek bir pakette bulunan nihai güce ve çok sayıda esnekliğe sahiptir. Buna ek olarak, bir kullanıcı Postgres'te prosedürel diller olarak desteklendiğinden Python, Perl, R, Java, PHP'yi SQL ile kolayca kullanabilir. MS SQL Server ayrıca yerleşik bir özellik olarak yordamsal dil desteği sağlar. Fakat bu özellik biraz dağınık, yavaş ve zayıf özelliklere sahip. Ayrıca, her zaman meydana gelen farklı hatalarla küçük hatalara sahiptir.
 
-### Regular İfadeler: Postgres, analitik çalışma için temel olarak çok sayıda normal ifade sağlar. SQL sunucusu ise Postgres tarafından sağlanan ifadelerle karşılaştırıldığında o kadar iyi olmayan like, substring, patindex'e sahiptir.
+### Regular İfadeler
+Postgres, analitik çalışma için temel olarak çok sayıda normal ifade sağlar. SQL sunucusu ise Postgres tarafından sağlanan ifadelerle karşılaştırıldığında o kadar iyi olmayan like, substring, patindex'e sahiptir.
 
-### Komut Dosyası Yeteneği: PostgreSQL komut satırında yürütlebilir fakat MS SAL Server GUI aracılığıyla yürütülür.
+### Komut Dosyası Yeteneği
+PostgreSQL komut satırında yürütlebilir fakat MS SAL Server GUI aracılığıyla yürütülür.
 
 # Temel Farklar
 SQL Server, iş ve farklı veri depolama çözümlerinin akışı, esasen e-ticaret için kullanılan analiz sistemi ve veri tabanı yönetimidir.
